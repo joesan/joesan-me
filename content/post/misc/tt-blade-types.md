@@ -1,7 +1,7 @@
 +++ 
 title="A non lethal intro to wood types in Table Tennis" 
 description="Table Tennis Blade Wood Types - Explained" 
-date=2026-12-22
+date=2026-12-18
 
 categories = ["Miscellaneous"] 
 tags = ["tt"] 
