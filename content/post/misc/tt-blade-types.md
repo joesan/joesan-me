@@ -1,6 +1,11 @@
-+++ title="A non lethal intro to wood types in Table Tennis" description="Table Tennis Blade Wood Types - Explained" date=2026-12-22
++++ 
+title="A non lethal intro to wood types in Table Tennis" 
+description="Table Tennis Blade Wood Types - Explained" 
+date=2026-12-22
 
-categories = ["Miscellaneous"] tags = ["tt"] +++
+categories = ["Miscellaneous"] 
+tags = ["tt"] 
++++
 
 
 # Table Tennis Blade Woods Explained: Soft vs. Stiff, in Plain Language
